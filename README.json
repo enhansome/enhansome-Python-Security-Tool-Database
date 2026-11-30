@@ -18,10 +18,10 @@
                 "language": "Ruby",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T18:00:03Z",
-                "open_issues": 603,
+                "open_issues": 609,
                 "owner": "rapid7",
                 "repo": "metasploit-framework",
-                "stars": 39705,
+                "stars": 39714,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -51,7 +51,7 @@
                 "open_issues": 54,
                 "owner": "apache",
                 "repo": "caldera",
-                "stars": 7577,
+                "stars": 7584,
                 "topics": [
                   "adversary-emulation",
                   "caldera",
@@ -80,7 +80,7 @@
                 "open_issues": 240,
                 "owner": "guardicore",
                 "repo": "monkey",
-                "stars": 7129,
+                "stars": 7131,
                 "topics": [
                   "adversary-emulation",
                   "infection-monkey",
@@ -107,7 +107,7 @@
                 "open_issues": 85,
                 "owner": "mandiant",
                 "repo": "flare-fakenet-ng",
-                "stars": 2230,
+                "stars": 2231,
                 "topics": [
                   "fakenet-ng",
                   "gsoc-2026",
@@ -167,7 +167,7 @@
                 "id": 281495346,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T18:46:42Z",
+                "last_commit": "2026-11-30T11:27:48Z",
                 "open_issues": 16,
                 "owner": "splunk",
                 "repo": "attack_data",
@@ -227,11 +227,11 @@
                 "id": 215366713,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T09:13:48Z",
+                "last_commit": "2026-11-30T10:53:44Z",
                 "open_issues": 25,
                 "owner": "kevoreilly",
                 "repo": "CAPEv2",
-                "stars": 3718,
+                "stars": 3725,
                 "topics": [
                   "cape",
                   "configs",
@@ -370,11 +370,11 @@
                 "id": 162998479,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T05:13:32Z",
-                "open_issues": 431,
+                "last_commit": "2026-11-30T05:15:54Z",
+                "open_issues": 429,
                 "owner": "sherlock-project",
                 "repo": "sherlock",
-                "stars": 119063,
+                "stars": 119460,
                 "topics": [
                   "cli",
                   "cti",
@@ -412,7 +412,7 @@
                 "open_issues": 424,
                 "owner": "smicallef",
                 "repo": "spiderfoot",
-                "stars": 25085,
+                "stars": 25114,
                 "topics": [
                   "attacksurface",
                   "cti",
@@ -453,7 +453,7 @@
                 "open_issues": 16,
                 "owner": "laramies",
                 "repo": "theHarvester",
-                "stars": 18477,
+                "stars": 18491,
                 "topics": [
                   "blueteam",
                   "discovery",
@@ -485,7 +485,7 @@
                 "open_issues": 9,
                 "owner": "Datalux",
                 "repo": "Osintgram",
-                "stars": 15955,
+                "stars": 15971,
                 "topics": [
                   "analysis",
                   "hacking",
@@ -520,7 +520,7 @@
                 "open_issues": 122,
                 "owner": "megadose",
                 "repo": "holehe",
-                "stars": 15795,
+                "stars": 15808,
                 "topics": [
                   "ebay",
                   "email",
@@ -557,7 +557,7 @@
                 "open_issues": 16,
                 "owner": "antoniaci",
                 "repo": "blackbird",
-                "stars": 10345,
+                "stars": 10359,
                 "topics": [
                   "cybersecurity",
                   "osint",
@@ -601,10 +601,10 @@
                 "language": "Python",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-27T13:53:05Z",
-                "open_issues": 93,
+                "open_issues": 94,
                 "owner": "intelowlproject",
                 "repo": "IntelOwl",
-                "stars": 4838,
+                "stars": 4839,
                 "topics": [
                   "cyber-security",
                   "cyber-threat-intelligence",
@@ -646,7 +646,7 @@
                 "open_issues": 4,
                 "owner": "AzizKpln",
                 "repo": "Gokboru_Intel",
-                "stars": 2156,
+                "stars": 2158,
                 "topics": [
                   "advanced",
                   "advanced-osint-tool",
@@ -722,7 +722,7 @@
                 "open_issues": 21,
                 "owner": "laramies",
                 "repo": "metagoofil",
-                "stars": 1376,
+                "stars": 1379,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:17:43.746Z"
@@ -743,7 +743,7 @@
                 "open_issues": 5,
                 "owner": "daprofiler",
                 "repo": "DaProfiler",
-                "stars": 1064,
+                "stars": 1065,
                 "topics": [
                   "email",
                   "emails",
@@ -786,10 +786,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-24T03:54:16Z",
-                "open_issues": 314,
+                "open_issues": 316,
                 "owner": "networkx",
                 "repo": "networkx",
-                "stars": 17429,
+                "stars": 17433,
                 "topics": [
                   "complex-networks",
                   "graph-algorithms",
@@ -815,10 +815,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T19:23:39Z",
-                "open_issues": 324,
+                "open_issues": 328,
                 "owner": "fortra",
                 "repo": "impacket",
-                "stars": 16331,
+                "stars": 16335,
                 "topics": [
                   "dcerpc",
                   "dcom",
@@ -846,8 +846,8 @@
                 "id": 43509302,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-27T05:31:19Z",
-                "open_issues": 141,
+                "last_commit": "2026-11-29T17:53:02Z",
+                "open_issues": 143,
                 "owner": "secdev",
                 "repo": "scapy",
                 "stars": 12719,
@@ -893,7 +893,7 @@
                 "open_issues": 41,
                 "owner": "lanjelot",
                 "repo": "patator",
-                "stars": 3952,
+                "stars": 3953,
                 "topics": [
                   "brute-force",
                   "pentest"
@@ -921,10 +921,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-24T21:10:36Z",
-                "open_issues": 14,
+                "open_issues": 16,
                 "owner": "sqlmapproject",
                 "repo": "sqlmap",
-                "stars": 39077,
+                "stars": 39086,
                 "topics": [
                   "api-security",
                   "appsec",
@@ -1024,7 +1024,7 @@
                 "open_issues": 27,
                 "owner": "trustedsec",
                 "repo": "social-engineer-toolkit",
-                "stars": 15527,
+                "stars": 15532,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:17:43.746Z"
@@ -1074,11 +1074,11 @@
                 "id": 131129792,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-09T15:00:39Z",
-                "open_issues": 269,
+                "last_commit": "2026-11-30T11:22:34Z",
+                "open_issues": 270,
                 "owner": "PyCQA",
                 "repo": "bandit",
-                "stars": 8409,
+                "stars": 8410,
                 "topics": [
                   "bandit",
                   "linter",
@@ -1107,7 +1107,7 @@
                 "open_issues": 16,
                 "owner": "infobyte",
                 "repo": "faraday",
-                "stars": 6978,
+                "stars": 7017,
                 "topics": [
                   "appsec",
                   "autonomous-agents",
@@ -1149,7 +1149,7 @@
                 "open_issues": 15,
                 "owner": "evyatarmeged",
                 "repo": "Raccoon",
-                "stars": 4083,
+                "stars": 4084,
                 "topics": [
                   "enumeration",
                   "fuzzing",
@@ -1190,10 +1190,10 @@
                 "language": "Go",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T04:33:10Z",
-                "open_issues": 37,
+                "open_issues": 38,
                 "owner": "bettercap",
                 "repo": "bettercap",
-                "stars": 20372,
+                "stars": 20380,
                 "topics": [
                   "ble",
                   "deauthentication-attack",
@@ -1235,7 +1235,7 @@
                 "open_issues": 352,
                 "owner": "derv82",
                 "repo": "wifite2",
-                "stars": 8296,
+                "stars": 8297,
                 "topics": [
                   "wifi-cracker",
                   "wifi-password",
@@ -1255,7 +1255,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:13:08.826Z",
+    "last_updated": "2026-11-30T11:28:11.917Z",
     "original_repository_info": {
       "archived": false,
       "description": "Solid Python toolkit for those in the security industry. Some by me, most by smarter people.",
